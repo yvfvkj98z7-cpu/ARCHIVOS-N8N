@@ -1,24 +1,14 @@
-# ARCHIVOS-N8N
+# ARCHIVOS-N8N · Cerebro Central
 
-Repositorio con un workflow base de n8n para recibir archivos por `webhook` y un archivo de ejemplo para probar la carga.
+Memoria y piezas del "equipo" de IAs de Electronic Home.
 
-## Contenido
-
-- `workflows/recepcion-archivos-n8n.json`: workflow importable en n8n.
-- `samples/archivo-ejemplo.txt`: archivo simple para probar el envío.
-
-## Cómo usarlo
-
-1. Importa `workflows/recepcion-archivos-n8n.json` en n8n.
-2. Activa el workflow.
-3. Envía un archivo al webhook usando `multipart/form-data`.
-
-Ejemplo:
-
-```bash
-curl -X POST \
-  -F "archivo=@samples/archivo-ejemplo.txt" \
-  http://localhost:5678/webhook/recepcion-archivos
-```
-
-La respuesta devuelve un JSON con la fecha de recepción, la cantidad de archivos recibidos y sus metadatos básicos.
+| Qué | Dónde |
+|---|---|
+| Memoria del proyecto | `CLAUDE.md` |
+| Capas (global, proyecto, área) | `capas/`, `areas/` |
+| Skills propias | `.claude/skills/` |
+| Estado de n8n nube | `INVENTARIO-N8N.md` |
+| Arquitectura | `ARQUITECTURA.md` |
+| Puente con ChatGPT (DOT) | `puente/` |
+| Cuándo MCP y cuándo CLI | `docs/MCP-vs-CLI.md` |
+| Workflow base de recepción de archivos | `workflows/recepcion-archivos-n8n.json` (probar con `samples/archivo-ejemplo.txt`) |
