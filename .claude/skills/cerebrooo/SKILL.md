@@ -10,7 +10,7 @@ description: Palabra clave "Cerebrooo". Junta lo pendiente de la conversación (
    ```sql
    select cerebro_ingresar_item('<id-chat>', '<tipo>', '<texto>', '<área>');
    ```
-   - `<id-chat>`: `claude-code-AAAA-MM-DD-<tema>`; registrarlo antes en `cerebro_chats` (fuente `Claude Code (nube)`).
+   - `<id-chat>`: `claude-code-AAAA-MM-DD-<tema>`; registrarlo antes en `cerebro_chats` (fuente `Claude Code (nube)`; `ficha_raw` es obligatorio: resumen de 1 o 2 líneas).
    - Devuelve `nuevo` o `duplicado`. Duplicado está bien: suma `veces_visto`.
 4. Si algo necesita a Paulo (login, QR, permiso, pegar algo): fila en `cerebro_tareas_paulo` con `link` directo a la pantalla exacta y `origen` = `Claude Code`.
 5. Si es un procedimiento repetible (tercera vez que se hace), va también como habilidad en `cerebro_habilidades` (`id` kebab, `nombre`, `descripcion`, `contenido`, `para`).
