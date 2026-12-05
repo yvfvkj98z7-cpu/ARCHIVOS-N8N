@@ -44,3 +44,11 @@ Un "equipo" de IAs que se pasa el trabajo y se reparte los problemas:
 - No un workflow por acción: sumar a uno existente; un solo camino para texto y foto.
 - Meta AI entra solo vía WhatsApp Importaciones con "Cerebrooo".
 - n8n local → nube: `POST /webhook/entrada`. Nube → local: el local consulta `GET /webhook/bandeja` (sin túnel).
+
+## Capas y skills (clase "Arma tu Claude Code")
+- Capas: global (`capas/CLAUDE.global.md` + Preferencias de claude.ai) → proyecto (este archivo) → área o cliente (`areas/<área>/CLAUDE.md`). El contexto baja, no sube ni se cruza.
+- Skills del proyecto en `.claude/skills/`: `cerebrooo` (guardar en el Cerebro), `grill-me` (buscar huecos a un plan, preguntas juntas), `inventario-n8n`.
+- Todo pedido: qué necesito, a dónde llegar, cuándo parar y cómo validar.
+- Tercera vez que se hace lo mismo → skill propia (acá y en `cerebro_habilidades`). No instalar skills por instalar.
+- CLI o skill antes que MCP conectado: ver `docs/MCP-vs-CLI.md`.
+- DOT (GPT de ChatGPT): instrucciones en `puente/dot-instrucciones.md`.
